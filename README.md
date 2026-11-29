@@ -1,4 +1,4 @@
-# CIRA: AI incident response with a Python policy gate
+# CIRA: Cyber Immune Recovery / Response Architecture
 
 CIRA watches a small lab (two servers), opens an incident when something serious happens, and uses **two AI models** to
 respond: a **fast model** that contains the threat within seconds, and a **deep model** that investigates in parallel
